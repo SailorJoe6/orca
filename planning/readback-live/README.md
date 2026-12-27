@@ -4,7 +4,7 @@ This directory is the shared project memory for Orca Readback and Live contribut
 
 ## Start here
 
-1. Read [the operating agreement](workflow.md) and [bootstrap contract/coverage](bootstrap.md). They govern discovery, authority, ownership, updates and recovery; availability is not a claim that every startup adapter is installed.
+1. Read [the operating agreement](workflow.md), [bootstrap contract](bootstrap.md) and [deployment evidence/limits](deployment.md). They govern discovery, authority, ownership, updates and recovery; installed configuration is not universal runtime certification.
 2. Read [the four-group contribution map](contributions/pr-map.md) and [the scope/decision guide](decisions/current-direction.md).
 3. Read the relevant [specification](spec.md), [implementation slice](slices/README.md) and [lifetime ADR](decisions/lifetimes.md) for your work.
 4. Obtain current task status and acceptance records from Orca/Pocock. The versioned documents contain requirements and sourced summaries, **not a second live task tracker**.
@@ -43,4 +43,4 @@ The specification and ten slice files preserve the approved source contracts and
 
 See [sources](sources.md) for original locations, approvals and known unavailable exports. Originals remain intact during migration; they are historical provenance, not competing authoritative planning copies after the committed cutover.
 
-This initial publication establishes the canonical reference. **It does not claim that automatic startup injection has already been installed or verified for every agent family.** Installation evidence and coverage must be recorded before declaring rollout complete; report concrete gaps without weakening the guarantee or modifying Orca product code without separate approval.
+The canonical reference and out-of-band configuration are installed. [Deployment evidence](deployment.md) distinguishes demonstrated Prime/OMP/Codex loading from blocked or unverified profiles and controls. **Universal startup certification is not complete.** Report concrete gaps without weakening the guarantee or modifying Orca product code without separate approval.

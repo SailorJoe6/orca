@@ -8,7 +8,7 @@ This requirement is stronger than making a file available. Do not declare univer
 
 ## Shared, non-versioned locator
 
-The proposed installation uses existing local Git configuration shared by the clone's worktrees:
+The installed locator uses existing local Git configuration shared by the clone's worktrees:
 
 ```text
 orcaPlanning.ref          refs/heads/JLanders/voice-planning
@@ -29,7 +29,7 @@ Resolve the ref to a full commit and read the index with `git show <commit>:<ind
 
 ## Provider research
 
-Read-only source/documentation research plus installed CLI help established the following candidate surfaces, **not a completed installation or verified launch matrix**:
+Read-only source/documentation research plus installed CLI help established the following surfaces. This research table is **not a verified launch matrix**; see [actual deployment evidence and limits](deployment.md) for what was subsequently configured and demonstrated.
 
 | Family         | Candidate supported surface                                             | Important limitation                                                                                                                                                                     |
 | -------------- | ----------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -46,7 +46,7 @@ Primary references include the installed Prime documentation, version-matched OM
 
 ## Rollout status and decision boundary
 
-The first documentation publication does **not** establish or certify the universal startup guarantee. No provider configuration is represented as installed by this report. Native/TUI/account coverage and existing sessions remain explicit validation work.
+The first publication established the reference without installing every adapter. Subsequent owner-approved installation and scoped Prime/OMP/Codex evidence are recorded in [the deployment report](deployment.md). Unavailable clients, unverified modes and the inconclusive unrelated-repository control remain explicit gaps; the universal startup guarantee is **not certified**.
 
 Owner decision 10 approves untracked, locally excluded provider-reference files physically inside worktrees. This preserves the no-tracked-dirt boundary: no tracked `.gitignore`, root instruction or code changes, and never force-add the references. The maintained [bootstrap instruction template](tools/bootstrap-instructions.md) points to committed Git objects, not mutable plan copies.
 
