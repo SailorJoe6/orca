@@ -46,7 +46,7 @@ Primary references include the installed Prime documentation, version-matched OM
 
 ## Rollout status and decision boundary
 
-The first publication established the reference without installing every adapter. Subsequent owner-approved installation and scoped Prime/OMP/Codex evidence are recorded in [the deployment report](deployment.md). Unavailable clients, unverified modes and the inconclusive unrelated-repository control remain explicit gaps; the universal startup guarantee is **not certified**.
+The first publication established the reference without installing every adapter. Subsequent owner-approved installation, scoped Prime/OMP/Codex evidence and structured scope/missing-reference controls are recorded in [the deployment report](deployment.md). Unavailable clients and unverified modes remain explicit gaps; the universal startup guarantee is **not certified**. Owner decision 11 keeps their client setup separate while accepting completion of this deployment stage; it does not waive the original guarantee.
 
 Owner decision 10 approves untracked, locally excluded provider-reference files physically inside worktrees. This preserves the no-tracked-dirt boundary: no tracked `.gitignore`, root instruction or code changes, and never force-add the references. The maintained [bootstrap instruction template](tools/bootstrap-instructions.md) points to committed Git objects, not mutable plan copies.
 

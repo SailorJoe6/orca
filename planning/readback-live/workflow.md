@@ -14,6 +14,8 @@ Implementation worktrees must have no tracked locator, modified `AGENTS.md`, `.g
 
 Owner decision 10 (2026-12-27) additionally permits provider-specific reference files to exist physically inside a worktree **only as untracked, locally excluded configuration**. Their source/reference is maintained outside implementation history, shared `info/exclude` protects ordinary staging, and force-adding is forbidden.
 
+Owner decision 11 (2026-12-27) accepts completion of this installation-and-available-profile verification stage with its demonstrated coverage recorded. Remaining client updates/sign-in and subsequent verification are separate work. The universal-startup requirement stays open for unverified modes, **not waived or declared complete**. See [deployment evidence and limits](deployment.md); do not change accounts, upgrade clients or infer new product/runtime authority from this stage's completion.
+
 Existing Orca/Git features and project-scoped out-of-band agent configuration are allowed. An Orca product-code change needs separate owner approval. Do not manufacture a new product feature or unrelated global behavior to satisfy this setup.
 
 ## 3. Planning ownership

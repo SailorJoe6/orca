@@ -43,4 +43,4 @@ The specification and ten slice files preserve the approved source contracts and
 
 See [sources](sources.md) for original locations, approvals and known unavailable exports. Originals remain intact during migration; they are historical provenance, not competing authoritative planning copies after the committed cutover.
 
-The canonical reference and out-of-band configuration are installed. [Deployment evidence](deployment.md) distinguishes demonstrated Prime/OMP/Codex loading from blocked or unverified profiles and controls. **Universal startup certification is not complete.** Report concrete gaps without weakening the guarantee or modifying Orca product code without separate approval.
+The canonical reference and out-of-band configuration are installed. [Deployment evidence](deployment.md) distinguishes demonstrated Prime/OMP/Codex loading and scoped controls from blocked or unverified modes. Owner decision 11 keeps client setup separate from this deployment stage. **Universal startup certification is not complete or waived.** Report concrete gaps without weakening the guarantee or modifying Orca product code without separate approval.
