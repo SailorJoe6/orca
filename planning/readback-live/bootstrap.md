@@ -48,7 +48,11 @@ Primary references include the installed Prime documentation, version-matched OM
 
 The first documentation publication does **not** establish or certify the universal startup guarantee. No provider configuration is represented as installed by this report. Native/TUI/account coverage and existing sessions remain explicit validation work.
 
-A concrete unresolved boundary is whether a locally excluded workspace rule is acceptable as a materialized reference when its source/configuration remains outside tracked implementation files. It produces no tracked `.gitignore`/code change, but is physically inside the workspace. Do not silently reinterpret the owner's out-of-band constraint or install provider-specific hacks to claim the guarantee. If existing allowed mechanisms cannot satisfy it, report the exact gap and obtain the necessary owner decision before changing scope or Orca product code.
+Owner decision 10 approves untracked, locally excluded provider-reference files physically inside worktrees. This preserves the no-tracked-dirt boundary: no tracked `.gitignore`, root instruction or code changes, and never force-add the references. The maintained [bootstrap instruction template](tools/bootstrap-instructions.md) points to committed Git objects, not mutable plan copies.
+
+Use the existing primary-checkout `.worktreeinclude` mechanism, itself locally excluded and untracked, to copy the provider references at new Orca worktree creation. Add only its exact helper paths to common Git `info/exclude`; preserve any existing local settings. Backfill existing worktrees explicitly without overwriting user-owned or tracked files. Global provider context can carry the same repository-conditional reference where the harness supports it.
+
+This permission is not proof of installation or universal runtime delivery. Validate each normal supported launch/profile path; report actual gaps instead of inventing an API or changing Orca product code.
 
 ## Completion evidence required
 

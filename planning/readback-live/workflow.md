@@ -12,6 +12,8 @@ Every new project-agent session, including manually opened sessions, must automa
 
 Implementation worktrees must have no tracked locator, modified `AGENTS.md`, `.gitignore` edit, workflow config or planning history introduced for this purpose. Configuration may live in Orca metadata, common Git-local metadata, or project-scoped harness/user configuration outside tracked implementation files. Do not hide edits to tracked files with `assume-unchanged` or `skip-worktree`. Never force-add a local-only bootstrap artifact to a code branch.
 
+Owner decision 10 (2026-12-27) additionally permits provider-specific reference files to exist physically inside a worktree **only as untracked, locally excluded configuration**. Their source/reference is maintained outside implementation history, shared `info/exclude` protects ordinary staging, and force-adding is forbidden.
+
 Existing Orca/Git features and project-scoped out-of-band agent configuration are allowed. An Orca product-code change needs separate owner approval. Do not manufacture a new product feature or unrelated global behavior to satisfy this setup.
 
 ## 3. Planning ownership
